@@ -57,8 +57,24 @@ Consider the sequence $x[n]$ windowed using a rectangular window of length $L$ o
 
 ---
 
-## 🚀 Repository Structure & Implementation
+## 🚀 Repository Structure
 
+```text
+├── Part_A/                             # Part A: FIR Filter Design
+│   ├── project_dsp_partA_1.m           # Window length computation & plotting
+│   ├── project_dsp_partA_2.m           # Filter impulse response generation
+│   ├── project_dsp_partA_3.m           # Impulse/Step responses & frequency/group delay plots
+│   └── project_dsp_partA_4.m           # Error function E(w) & deviation analysis
+│
+├── Part_B/                             # Part B: Signal Analysis using DFT
+│   ├── partB_1.m                       # Windowed signal generation (stem plot)
+│   ├── partB_2_1.m                     # DFT computation for N = L (stem plot)
+│   ├── partB_2_2.m                     # High-density DFT computation for N = 8192 (continuous plot)
+│   ├── partB_3.m                       # Analytical discussion script / verification
+│   └── partB_4.m                       # Rectangular vs. Shifted Hamming window comparison
+│
+└── Report/                             # Project Documentation
+    └── Digital_Signal_Processing.pdf                 # Final comprehensive academic report
 
 ---
 
